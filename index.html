@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Калькулятор</h1>
+
+        <input type="number" id="firstNumber" placeholder="Первое число">
+        <input type="number" id="secondNumber" placeholder="Второе число">
+
+        <div class="buttons">
+            <button onclick="calculate('+')">+</button>
+            <button onclick="calculate('-')">−</button>
+            <button onclick="calculate('*')">×</button>
+            <button onclick="calculate('/')">÷</button>
+        </div>
+
+        <button class="clear" onclick="clearCalculator()">Очистить</button>
+
+        <h2 id="result">Результат: 0</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
